@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-17",
-  "source_updated": "2026-12-17 04:27 KST",
+  "source_updated": "2026-12-17 08:03 KST",
   "fx": {
     "USD": 1351,
     "EUR": 1447,
@@ -20,23 +20,23 @@
       "vintage": false,
       "instrument": "CA_ETS",
       "mode": "manual",
-      "last": 28.81,
+      "last": 32.88,
       "last_date": null,
-      "last_label": "26.06",
+      "last_label": "26.11",
       "observation": {
-        "label": "26.06",
-        "period_start": "2026-06-01",
-        "period_end": "2026-06-30",
+        "label": "26.11",
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30",
         "precision": "month",
-        "price": 28.81,
+        "price": 32.88,
         "volume": null
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 38922.31,
+      "last_krw": 44420.880000000005,
       "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
-      "source": "기존 대표값(출처는 note 참조)",
+      "source": "CA-퀘벡 공동경매 #49 (2026-11-18) 현재빈티지 정산가 · CARB 요약보고서·복수 보도 일치",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
@@ -58,20 +58,19 @@
       },
       "published_change_basis": {},
       "last_trade": null,
-      "n_points": 13,
+      "n_points": 15,
       "range_1y": {
-        "high": 28.81,
-        "low": 25.87,
+        "high": 32.88,
+        "low": 27.94,
         "pos": 1.0,
         "basis": "published_quotes",
-        "end_label": "26.06",
+        "end_label": "26.11",
         "covers_full_year": true
       },
       "flat_run": 1,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
-        "관측 지연 170일 (월값은 월말 기준 최소 경과일)",
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
       ]
     },
@@ -84,23 +83,23 @@
       "vintage": false,
       "instrument": "CN_CEA",
       "mode": "manual",
-      "last": 82.3,
+      "last": 87.26,
       "last_date": null,
-      "last_label": "26.06",
+      "last_label": "26.11",
       "observation": {
-        "label": "26.06",
-        "period_start": "2026-06-01",
-        "period_end": "2026-06-30",
+        "label": "26.11",
+        "period_start": "2026-11-01",
+        "period_end": "2026-11-30",
         "precision": "month",
-        "price": 82.3,
+        "price": 87.26,
         "volume": null
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 16542.3,
+      "last_krw": 17539.260000000002,
       "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
-      "source": "기존 대표값(출처는 note 참조)",
+      "source": "상하이환경에너지거래소 CEA 종가 2026-12-16 (중성탄회 zsbu·검색 확인) · 대조: 12/8 91.07(21财经)",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
@@ -122,20 +121,24 @@
       },
       "published_change_basis": {},
       "last_trade": null,
-      "n_points": 13,
+      "n_points": 14,
       "range_1y": {
-        "high": 83.0,
+        "high": 87.26,
         "low": 80.0,
-        "pos": 0.7666666666666657,
+        "pos": 1.0,
         "basis": "published_quotes",
-        "end_label": "26.06",
+        "end_label": "26.11",
         "covers_full_year": true
       },
       "flat_run": 1,
-      "excluded": [],
+      "excluded": [
+        {
+          "label": "26.12",
+          "reason": "future_or_incomplete_period"
+        }
+      ],
       "weighted_audit": null,
       "alerts": [
-        "관측 지연 170일 (월값은 월말 기준 최소 경과일)",
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
       ]
     },
@@ -164,7 +167,7 @@
       "last_krw": 16752.4,
       "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
-      "source": "ICE Futures Europe CORSIA EEU(2024-2026) 선물 — 블로그(빤딱이 26.8.12) 인용, 원문 미확인",
+      "source": "ICE CORSIA EEU(2024-2026) Dec26 선물 2026-12-09 (ICE 페이지·검색 확인, 원문 미열람) · eSignal 16.70 표시는 날짜 없어 제외",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
@@ -196,7 +199,12 @@
         "covers_full_year": true
       },
       "flat_run": 1,
-      "excluded": [],
+      "excluded": [
+        {
+          "label": "26.12",
+          "reason": "future_or_incomplete_period"
+        }
+      ],
       "weighted_audit": null,
       "alerts": [
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
@@ -227,7 +235,7 @@
       "last_krw": 121302.01,
       "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
-      "source": "2026-08-24 수동 입력(로컬 사본) — 출처 기록 없음",
+      "source": "ICE EUA Dec26 선물 정산가 2026-12-15 (purelyenergy 집계·검색 확인, 원문 미열람) · 대조: EEX 경매 12/14 80.86, 12/8 83.37",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
@@ -259,7 +267,12 @@
         "covers_full_year": true
       },
       "flat_run": 1,
-      "excluded": [],
+      "excluded": [
+        {
+          "label": "26.12",
+          "reason": "future_or_incomplete_period"
+        }
+      ],
       "weighted_audit": null,
       "alerts": [
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
@@ -3112,87 +3125,23 @@
       "vintage": false,
       "instrument": "RGGI",
       "mode": "manual",
-      "last": 35.0,
+      "last": 37.65,
       "last_date": null,
-      "last_label": "26.06",
+      "last_label": "26.09",
       "observation": {
-        "label": "26.06",
-        "period_start": "2026-06-01",
-        "period_end": "2026-06-30",
+        "label": "26.09",
+        "period_start": "2026-09-01",
+        "period_end": "2026-09-30",
         "precision": "month",
-        "price": 35.0,
+        "price": 37.65,
         "volume": null
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 47285.0,
+      "last_krw": 50865.15,
       "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
-      "source": "기존 대표값(출처는 note 참조)",
-      "source_scope": "latest_status_only_not_per_observation",
-      "source_since": null,
-      "changes": {
-        "1주": null,
-        "1개월": null,
-        "3개월": null,
-        "6개월": null,
-        "1년": null,
-        "직전관측": null
-      },
-      "change_basis": {},
-      "published_price_changes": {
-        "1주": null,
-        "1개월": null,
-        "3개월": null,
-        "6개월": null,
-        "1년": null,
-        "직전관측": null
-      },
-      "published_change_basis": {},
-      "last_trade": null,
-      "n_points": 13,
-      "range_1y": {
-        "high": 35.0,
-        "low": 19.63,
-        "pos": 1.0,
-        "basis": "published_quotes",
-        "end_label": "26.06",
-        "covers_full_year": true
-      },
-      "flat_run": 1,
-      "excluded": [],
-      "weighted_audit": null,
-      "alerts": [
-        "관측 지연 170일 (월값은 월말 기준 최소 경과일)",
-        "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
-      ]
-    },
-    {
-      "key": "UK_ETS",
-      "label": "영국 UK ETS (UKA)",
-      "cur": "GBP",
-      "auto": false,
-      "eco": false,
-      "vintage": false,
-      "instrument": "UK_ETS",
-      "mode": "manual",
-      "last": 54.87,
-      "last_date": null,
-      "last_label": "26.07",
-      "observation": {
-        "label": "26.07",
-        "period_start": "2026-07-01",
-        "period_end": "2026-07-31",
-        "precision": "month",
-        "price": 54.87,
-        "volume": null
-      },
-      "volume": null,
-      "price_kind": "manual_quote",
-      "last_krw": 94650.75,
-      "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
-      "fx_basis": "latest_snapshot_not_historical",
-      "source": "기존 대표값(출처는 note 참조)",
+      "source": "RGGI 경매 74 (2026-12-02) 낙찰가 · RGGI 보도자료 12/4·복수 보도 일치(사상 최고)",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
@@ -3216,18 +3165,90 @@
       "last_trade": null,
       "n_points": 14,
       "range_1y": {
-        "high": 54.87,
-        "low": 46.0,
+        "high": 37.65,
+        "low": 22.25,
         "pos": 1.0,
         "basis": "published_quotes",
-        "end_label": "26.07",
+        "end_label": "26.09",
         "covers_full_year": true
       },
       "flat_run": 1,
-      "excluded": [],
+      "excluded": [
+        {
+          "label": "26.12",
+          "reason": "future_or_incomplete_period"
+        }
+      ],
       "weighted_audit": null,
       "alerts": [
-        "관측 지연 139일 (월값은 월말 기준 최소 경과일)",
+        "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
+      ]
+    },
+    {
+      "key": "UK_ETS",
+      "label": "영국 UK ETS (UKA)",
+      "cur": "GBP",
+      "auto": false,
+      "eco": false,
+      "vintage": false,
+      "instrument": "UK_ETS",
+      "mode": "manual",
+      "last": 63.94,
+      "last_date": null,
+      "last_label": "26.10",
+      "observation": {
+        "label": "26.10",
+        "period_start": "2026-10-01",
+        "period_end": "2026-10-31",
+        "precision": "month",
+        "price": 63.94,
+        "volume": null
+      },
+      "volume": null,
+      "price_kind": "manual_quote",
+      "last_krw": 110296.5,
+      "fx_asof": "2026-12-16 ECB 기준환율(Frankfurter)",
+      "fx_basis": "latest_snapshot_not_historical",
+      "source": "ICE UKA 선물 정산가 2026-12-14 (purelyenergy 집계·검색 확인, 원문 미열람)",
+      "source_scope": "latest_status_only_not_per_observation",
+      "source_since": null,
+      "changes": {
+        "1주": null,
+        "1개월": null,
+        "3개월": null,
+        "6개월": null,
+        "1년": null,
+        "직전관측": null
+      },
+      "change_basis": {},
+      "published_price_changes": {
+        "1주": null,
+        "1개월": null,
+        "3개월": null,
+        "6개월": null,
+        "1년": null,
+        "직전관측": null
+      },
+      "published_change_basis": {},
+      "last_trade": null,
+      "n_points": 15,
+      "range_1y": {
+        "high": 63.94,
+        "low": 46.0,
+        "pos": 1.0,
+        "basis": "published_quotes",
+        "end_label": "26.10",
+        "covers_full_year": true
+      },
+      "flat_run": 1,
+      "excluded": [
+        {
+          "label": "26.12",
+          "reason": "future_or_incomplete_period"
+        }
+      ],
+      "weighted_audit": null,
+      "alerts": [
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
       ]
     },
@@ -3379,5 +3400,5 @@
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "b5cf5f847cfc154cccd3409f0383963418b896a1dedb09ea8a3317d1fa0a8db5"
+  "source_sha256": "a079395f46cac79c729c84286a8499e3bf8fa2b830295cc2bc4143dba7eb88d7"
 }
