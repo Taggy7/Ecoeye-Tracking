@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-20",
-  "source_updated": "2026-12-19 00:46 KST",
+  "source_updated": "2026-12-20 07:26 KST",
   "fx": {
     "USD": 1345,
     "EUR": 1440,
@@ -209,6 +209,67 @@
       "alerts": [
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
       ]
+    },
+    {
+      "key": "CORSIA_ABX",
+      "label": "CORSIA 참고 (Abaxx CP1)",
+      "cur": "USD",
+      "auto": true,
+      "eco": true,
+      "vintage": false,
+      "instrument": "CORSIA_ABX",
+      "mode": "auto",
+      "last": 13.32,
+      "last_date": "2026-12-18",
+      "last_label": "26.12.18",
+      "observation": {
+        "label": "26.12.18",
+        "period_start": "2026-12-18",
+        "period_end": "2026-12-18",
+        "precision": "day",
+        "price": 13.32,
+        "volume": null
+      },
+      "volume": null,
+      "price_kind": "published_quote",
+      "last_krw": 17915.4,
+      "fx_asof": "2026-12-18 ECB 기준환율(Frankfurter)",
+      "fx_basis": "latest_snapshot_not_historical",
+      "source": "Abaxx CP1(CORSIA Phase One) 선물 12월물 정산가 — 거래소 일일 SPAN 파일",
+      "source_scope": "latest_status_only_not_per_observation",
+      "source_since": null,
+      "changes": {
+        "1주": null,
+        "1개월": null,
+        "3개월": null,
+        "6개월": null,
+        "1년": null,
+        "직전관측": null
+      },
+      "change_basis": {},
+      "published_price_changes": {
+        "1주": null,
+        "1개월": null,
+        "3개월": null,
+        "6개월": null,
+        "1년": null,
+        "직전관측": null
+      },
+      "published_change_basis": {},
+      "last_trade": null,
+      "n_points": 1,
+      "range_1y": {
+        "high": 13.32,
+        "low": 13.32,
+        "pos": null,
+        "basis": "published_quotes",
+        "end_label": "26.12.18",
+        "covers_full_year": false
+      },
+      "flat_run": 1,
+      "excluded": [],
+      "weighted_audit": null,
+      "alerts": []
     },
     {
       "key": "EU_ETS",
@@ -3398,7 +3459,16 @@
       "basis": "VCM 26.06 / KAU26 26.12.03",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
+    },
+    {
+      "name": "CORSIA / CORSIA_ABX",
+      "value": null,
+      "latest_quote_ratio": 0.9309309309309308,
+      "comparable": false,
+      "basis": "CORSIA 26.08 / CORSIA_ABX 26.12.18",
+      "last_common_trade": null,
+      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "10c0a8462685925e822713f52c9868ed35cc397feaee11ca61f923ace80c3fe3"
+  "source_sha256": "f62d235c3f4d9115275c609003e57a2420947fd691a025f48fd9b3839eba7ba7"
 }
