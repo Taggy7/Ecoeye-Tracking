@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-20",
-  "source_updated": "2026-12-20 16:55 KST",
+  "source_updated": "2026-12-20 07:26 KST",
   "fx": {
     "USD": 1345,
     "EUR": 1440,
@@ -146,30 +146,30 @@
       "key": "CORSIA",
       "label": "CORSIA (적격 EEU)",
       "cur": "USD",
-      "auto": true,
+      "auto": false,
       "eco": true,
       "vintage": false,
       "instrument": "CORSIA",
-      "mode": "auto",
-      "last": 13.2,
-      "last_date": "2026-12-18",
-      "last_label": "26.12.18",
+      "mode": "manual",
+      "last": 12.4,
+      "last_date": null,
+      "last_label": "26.08",
       "observation": {
-        "label": "26.12.18",
-        "period_start": "2026-12-18",
-        "period_end": "2026-12-18",
-        "precision": "day",
-        "price": 13.2,
+        "label": "26.08",
+        "period_start": "2026-08-01",
+        "period_end": "2026-08-31",
+        "precision": "month",
+        "price": 12.4,
         "volume": null
       },
       "volume": null,
-      "price_kind": "published_quote",
-      "last_krw": 17754.0,
+      "price_kind": "manual_quote",
+      "last_krw": 16678.0,
       "fx_asof": "2026-12-18 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
-      "source": "ICE CORSIA EEU(2024-26) 선물 12월물 정산가 — eSignal 지연시세",
+      "source": "ICE CORSIA EEU(2024-2026) Dec26 선물 2026-12-09 (ICE 페이지·검색 확인, 원문 미열람) · eSignal 16.70 표시는 날짜 없어 제외",
       "source_scope": "latest_status_only_not_per_observation",
-      "source_since": "26.12.18",
+      "source_since": null,
       "changes": {
         "1주": null,
         "1개월": null,
@@ -189,14 +189,14 @@
       },
       "published_change_basis": {},
       "last_trade": null,
-      "n_points": 1,
+      "n_points": 14,
       "range_1y": {
-        "high": 13.2,
-        "low": 13.2,
-        "pos": null,
+        "high": 18.0,
+        "low": 12.4,
+        "pos": 0.0,
         "basis": "published_quotes",
-        "end_label": "26.12.18",
-        "covers_full_year": false
+        "end_label": "26.08",
+        "covers_full_year": true
       },
       "flat_run": 1,
       "excluded": [
@@ -206,7 +206,9 @@
         }
       ],
       "weighted_audit": null,
-      "alerts": []
+      "alerts": [
+        "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
+      ]
     },
     {
       "key": "CORSIA_ABX",
@@ -3443,9 +3445,9 @@
     {
       "name": "CORSIA / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.6038775510204082,
+      "latest_quote_ratio": 0.5672789115646258,
       "comparable": false,
-      "basis": "CORSIA 26.12.18 / KAU26 26.12.03",
+      "basis": "CORSIA 26.08 / KAU26 26.12.03",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
@@ -3460,16 +3462,13 @@
     },
     {
       "name": "CORSIA / CORSIA_ABX",
-      "value": 0.9909909909909909,
-      "latest_quote_ratio": 0.9909909909909909,
-      "comparable": true,
-      "basis": "CORSIA 26.12.18 / CORSIA_ABX 26.12.18",
-      "last_common_trade": {
-        "label": "26.12.18",
-        "value": 0.990990990990991
-      },
-      "note": "동일 관측일·거래 확인"
+      "value": null,
+      "latest_quote_ratio": 0.9309309309309308,
+      "comparable": false,
+      "basis": "CORSIA 26.08 / CORSIA_ABX 26.12.18",
+      "last_common_trade": null,
+      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "910d7363eb7dddda75e3c2984a31d4c10100acad4529e573a75ed8457aed2b2e"
+  "source_sha256": "f62d235c3f4d9115275c609003e57a2420947fd691a025f48fd9b3839eba7ba7"
 }
