@@ -55,6 +55,12 @@ jobs:
         with:
           python-version: '3.11'
 
+      - name: 공공데이터포털 접속 진단 (작업 브랜치 전용 · 머지 안 함)
+        continue-on-error: true
+        env:
+          SERVICE_KEY: ${{ secrets.SERVICE_KEY }}
+        run: python3 tools/probe_krx.py
+
       - name: 자동 수집 (KRX 배출권·환율·EU)
         if: github.event_name != 'workflow_dispatch' || inputs.series == ''
         env:
