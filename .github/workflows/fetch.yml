@@ -100,3 +100,7 @@ jobs:
             git pull --rebase --quiet && git push && break
             sleep 5
           done
+
+      - name: 국내 시세 수집 점검 (오래 멈추면 실패로 표시 → GitHub 메일 알림)
+        if: github.event_name != 'workflow_dispatch' || inputs.series == ''
+        run: python3 fetch_prices.py --health

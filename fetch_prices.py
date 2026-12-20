@@ -25,6 +25,7 @@ import sys
 import json
 import ssl
 import datetime
+import time
 import html
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -40,7 +41,9 @@ SERVICE_KEY = os.environ.get("SERVICE_KEY", "").strip()
 # 2026-12 금융위원회가 V3 로 개편(구 주소 …/service/GetGeneralProductInfoService 는 「서비스 없음·폐기」 응답). 활용자가이드 V3 기준
 SERVICE_URL = "https://apis.data.go.kr/1160100/GetGeneralProductInfoService_V3"
 OP_NAME = "getCertifiedEmissionReductionPriceInfo_V3"
-BACKFILL_WEEKDAYS = 15                               # 최근 15영업일(약 3주)을 매번 점검
+BACKFILL_WEEKDAYS = 25                               # 최근 25영업일(약 5주)을 매번 점검 — 포털이 며칠 막혀도 나중에 채운다
+KRX_GIVE_UP_AFTER = 3                                # 재시도 후에도 연속 3일 무응답이면 이번 실행은 접고 다음 실행에 맡긴다
+HEALTH_MAX_WEEKDAYS = 5                              # 국내 시세가 이보다 오래 안 들어오면 실행을 실패로 표시(메일 알림)
 STOP_AFTER_WEEKDAYS = 10                             # 이만큼 안 들어오면 「수집 중단」으로 표시
 UA = {"User-Agent": "carbon-tracker/3.0"}
 
@@ -224,7 +227,7 @@ def krx_call(day):
               "numOfRows": "100", "pageNo": "1"}
     url = f"{SERVICE_URL}/{OP_NAME}?" + urllib.parse.urlencode(params, safe="")
     try:
-        raw = http_get(url)
+        raw = http_get(url, timeout=20)
     except Exception as e:
         log(f"  {day} 호출 실패: {str(e)[:80]}")
         return None
@@ -333,7 +336,7 @@ def apply_krx_day(data, day, items):
     return done
 
 
-def fetch_krx(data, today=None, caller=krx_call):
+def fetch_krx(data, today=None, caller=krx_call, pause=time.sleep):
     if not SERVICE_KEY and caller is krx_call:
         log("⚠️ SERVICE_KEY 미설정 — GitHub Secrets 에 SERVICE_KEY 를 등록하세요. KRX 수집을 건너뜁니다.")
         return 0
@@ -347,11 +350,20 @@ def fetch_krx(data, today=None, caller=krx_call):
         window = [d for d in window if d.weekday() < 5]
     todo = [d for d in window if label_of(d) not in done_set]
     log(f"KRX: {'전 종목 전체 재수집 — ' if deep else ''}최근 {len(window)}영업일 중 안 받은 날 {len(todo)}일 조회")
-    filled, answered = 0, 0
-    for d in todo:
+    filled, answered, misses = 0, 0, 0
+    for i, d in enumerate(todo):
         items = caller(d)
-        if items is not None:
-            answered += 1
+        if items is None:                 # 시간 초과·연결 끊김 — 잠시 뒤 한 번 더
+            pause(5)
+            items = caller(d)
+        if items is None:
+            misses += 1
+            if misses >= KRX_GIVE_UP_AFTER:
+                log(f"  ⚠️ 연속 {misses}일 무응답 — 포털 접속 불안정. 남은 {len(todo) - i - 1}일은 다음 실행에서 다시 시도")
+                break
+            continue
+        misses = 0
+        answered += 1
         if not items:
             continue
         keys = apply_krx_day(data, d, items)
@@ -619,11 +631,29 @@ def manual_update(data):
 
 
 # ───────────────────────── 실행 ─────────────────────────
+def health(data, today=None):
+    """국내 시세 마지막 수집일이 HEALTH_MAX_WEEKDAYS 영업일보다 오래됐으면 1 (실행 실패로 표시해 메일 알림)"""
+    today = today or now_kst().date()
+    done = data.get("krx_done") or []
+    if not done:
+        log("⛔ 국내 시세 수집 기록 없음")
+        return 1
+    last = max(done, key=parse_label)
+    gap = weekdays_between(parse_label(last), today)
+    if gap > HEALTH_MAX_WEEKDAYS:
+        log(f"⛔ 국내 시세가 {last} 이후 {gap}영업일째 안 들어옴 — 공공데이터포털 API 주소·키·접속을 확인하세요")
+        return 1
+    log(f"✅ 국내 시세 정상 (마지막 {last}, {gap}영업일 전)")
+    return 0
+
+
 def main(argv):
     log("=== 탄소배출권 가격 수집 v3 ===")
     data = load_data()
     if data is None:
         sys.exit(1)
+    if "--health" in argv:
+        sys.exit(health(data))
     before = snapshot(data)
     migrate(data)
     if "--manual" in argv:
