@@ -37,8 +37,9 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 DATA_FILE = os.path.join(HERE, "data", "prices.json")
 
 SERVICE_KEY = os.environ.get("SERVICE_KEY", "").strip()
-SERVICE_URL = "https://apis.data.go.kr/1160100/service/GetGeneralProductInfoService"
-OP_NAME = "getCertifiedEmissionReductionPriceInfo"   # 공공데이터포털 상세기능에서 확인된 이름
+# 2026-12 금융위원회가 V3 로 개편(구 주소 …/service/GetGeneralProductInfoService 는 「서비스 없음·폐기」 응답). 활용자가이드 V3 기준
+SERVICE_URL = "https://apis.data.go.kr/1160100/GetGeneralProductInfoService_V3"
+OP_NAME = "getCertifiedEmissionReductionPriceInfo_V3"
 BACKFILL_WEEKDAYS = 15                               # 최근 15영업일(약 3주)을 매번 점검
 STOP_AFTER_WEEKDAYS = 10                             # 이만큼 안 들어오면 「수집 중단」으로 표시
 UA = {"User-Agent": "carbon-tracker/3.0"}
