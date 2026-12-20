@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 07:26 KST",
+  "updated": "2026-12-20 16:55 KST",
   "note": "KAU·KCU·KOC 는 공공데이터포털 일반상품시세(KRX 배출권시장)에서 평일 하루 두 번 자동 수집하고 빠진 날을 보충한다. 환율은 ECB 기준환율(Frankfurter) 자동. CORSIA 는 ICE 선물 12월물 정산가(eSignal 지연시세)를, CORSIA_ABX 는 Abaxx CP1 12월물 정산가(거래소 SPAN 파일)를 자동 수집(실패 시 기존 값 유지)하고, VCM·EU·영국·중국·캘리포니아·RGGI 는 무료 공개 원천이 없어 GitHub Actions 「Run workflow」로 값·날짜·출처를 입력한다(status.<지표>.source 에 출처 보관). 거래량 0 인 날은 거래 없이 기준가가 이어진 값이다.",
   "fx": {
     "USD": 1345,
@@ -106,7 +106,7 @@
       "color": "#49f3bb",
       "eco": true,
       "emph": true,
-      "auto": false,
+      "auto": true,
       "asof": "2026-12"
     },
     "KCU26": {
@@ -638,7 +638,8 @@
       "26.03": 18,
       "26.06": 17,
       "26.08": 12.4,
-      "26.12": 13.15
+      "26.12": 13.15,
+      "26.12.18": 13.2
     },
     "KAU26": {
       "26.06": 24500,
@@ -2673,9 +2674,10 @@
       "source": "ICE EUA Dec26 선물 정산가 2026-12-15 (purelyenergy 집계·검색 확인, 원문 미열람) · 대조: EEX 경매 12/14 80.86, 12/8 83.37"
     },
     "CORSIA": {
-      "mode": "manual",
-      "last": "26.12",
-      "source": "ICE CORSIA EEU(2024-2026) Dec26 선물 2026-12-09 (ICE 페이지·검색 확인, 원문 미열람) · eSignal 16.70 표시는 날짜 없어 제외"
+      "mode": "auto",
+      "last": "26.12.18",
+      "source": "ICE CORSIA EEU(2024-26) 선물 12월물 정산가 — eSignal 지연시세",
+      "contract": "Dec27"
     },
     "KAU25": {
       "mode": "stopped",
@@ -5212,5 +5214,11 @@
     "26.12.01",
     "26.12.02",
     "26.12.03"
-  ]
+  ],
+  "sources": {
+    "CORSIA": {
+      "src": "ICE CORSIA EEU(2024-26) 선물 12월물 정산가 — eSignal 지연시세",
+      "since": "26.12.18"
+    }
+  }
 }
