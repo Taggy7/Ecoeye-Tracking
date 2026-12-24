@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "as_of": "2026-12-24",
-  "source_updated": "2026-12-24 14:18 KST",
+  "as_of": "2026-12-25",
+  "source_updated": "2026-12-25 01:29 KST",
   "fx": {
-    "USD": 1339,
-    "EUR": 1429,
-    "GBP": 1708,
+    "USD": 1335,
+    "EUR": 1428,
+    "GBP": 1705,
     "CNY": 200
   },
-  "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+  "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
   "warnings": [],
   "indicators": [
     {
@@ -33,8 +33,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 44026.32000000001,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 43894.8,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "CA-퀘벡 공동경매 #49 (2026-11-18) 현재빈티지 정산가 · CARB 요약보고서·복수 보도 일치",
       "source_scope": "latest_status_only_not_per_observation",
@@ -97,7 +97,7 @@
       "volume": null,
       "price_kind": "manual_quote",
       "last_krw": 17452.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "상하이환경에너지거래소 CEA 종가 2026-12-16 (중성탄회 zsbu·검색 확인) · 대조: 12/8 91.07(21财经)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -151,21 +151,21 @@
       "vintage": false,
       "instrument": "CORSIA",
       "mode": "auto",
-      "last": 13.15,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last": 13.05,
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
-        "price": 13.15,
+        "price": 13.05,
         "volume": null
       },
       "volume": null,
       "price_kind": "published_quote",
-      "last_krw": 17607.850000000002,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 17421.75,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "ICE CORSIA EEU(2024-26) 선물 12월물 정산가 — eSignal 지연시세",
       "source_scope": "latest_status_only_not_per_observation",
@@ -176,14 +176,14 @@
         "3개월": null,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.0
+        "직전관측": -0.0076045627376425395
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 13.15,
-          "to_price": 13.15
+          "to_price": 13.05
         }
       },
       "published_price_changes": {
@@ -192,27 +192,27 @@
         "3개월": null,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.0
+        "직전관측": -0.0076045627376425395
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 13.15,
-          "to_price": 13.15
+          "to_price": 13.05
         }
       },
       "last_trade": null,
-      "n_points": 3,
+      "n_points": 4,
       "range_1y": {
         "high": 13.2,
-        "low": 13.15,
+        "low": 13.05,
         "pos": 0.0,
         "basis": "published_quotes",
-        "end_label": "26.12.22",
+        "end_label": "26.12.23",
         "covers_full_year": false
       },
-      "flat_run": 2,
+      "flat_run": 1,
       "excluded": [
         {
           "label": "26.12",
@@ -244,8 +244,8 @@
       },
       "volume": null,
       "price_kind": "published_quote",
-      "last_krw": 17875.649999999998,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 17822.25,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "Abaxx CP1(CORSIA Phase One) 선물 12월물 정산가 — 거래소 일일 SPAN 파일",
       "source_scope": "latest_status_only_not_per_observation",
@@ -319,8 +319,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 119793.06999999999,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 119709.23999999999,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "ICE EUA Dec26 선물 정산가 2026-12-15 (purelyenergy 집계·검색 확인, 원문 미열람) · 대조: EEX 경매 12/14 80.86, 12/8 83.37",
       "source_scope": "latest_status_only_not_per_observation",
@@ -388,7 +388,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 22550.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -449,7 +449,7 @@
       "weighted_audit": null,
       "alerts": [
         "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
-        "관측 지연 113일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 114일 (월값은 월말 기준 최소 경과일)",
         "수집 중단: 26.09.02 이후 API 응답에 이 종목이 없음"
       ]
     },
@@ -463,12 +463,12 @@
       "instrument": "i-KCU26",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -476,7 +476,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -500,38 +500,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 22550.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -540,7 +540,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -557,12 +557,12 @@
       "instrument": "i-KOC21-26",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -570,7 +570,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -594,38 +594,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 23800.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -634,7 +634,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -651,12 +651,12 @@
       "instrument": "i-KOC22-27",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -664,7 +664,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -688,38 +688,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 24300.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -728,7 +728,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -744,122 +744,126 @@
       "vintage": true,
       "instrument": "i-KOC23-28",
       "mode": "auto",
-      "last": 31000.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last": 31500.0,
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
-        "price": 31000.0,
-        "volume": 0.0
+        "price": 31500.0,
+        "volume": 10000.0
       },
-      "volume": 0.0,
-      "price_kind": "reference_no_trade",
-      "last_krw": 31000.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "volume": 10000.0,
+      "price_kind": "trade_confirmed_close",
+      "last_krw": 31500.0,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
         "1주": null,
-        "1개월": 0.21153846153846145,
+        "1개월": null,
         "3개월": null,
-        "6개월": null,
-        "1년": null,
-        "직전관측": 0.0015898251192367763
-      },
-      "change_basis": {
-        "직전관측": {
-          "from": "26.08.21",
-          "to": "26.08.24",
-          "from_price": 31450.0,
-          "to_price": 31500.0
-        },
-        "1주": {
-          "from": "26.07.24",
-          "to": "26.08.24",
-          "target": "2026-08-17",
-          "baseline_lag_days": 24,
-          "from_price": 26000.0,
-          "to_price": 31500.0
-        },
-        "1개월": {
-          "from": "26.07.24",
-          "to": "26.08.24",
-          "target": "2026-07-25",
-          "baseline_lag_days": 1,
-          "from_price": 26000.0,
-          "to_price": 31500.0
-        }
-      },
-      "published_price_changes": {
-        "1주": 0.0,
-        "1개월": 0.0,
-        "3개월": -0.015873015873015928,
         "6개월": null,
         "1년": null,
         "직전관측": 0.0
       },
-      "published_change_basis": {
+      "change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
-          "from_price": 31000.0,
-          "to_price": 31000.0
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "from_price": 31500.0,
+          "to_price": 31500.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
-          "baseline_lag_days": 0,
-          "from_price": 31000.0,
-          "to_price": 31000.0
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-12-16",
+          "baseline_lag_days": 114,
+          "from_price": 31500.0,
+          "to_price": 31500.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
-          "from_price": 31000.0,
-          "to_price": 31000.0
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 91,
+          "from_price": 31500.0,
+          "to_price": 31500.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-09-23",
+          "baseline_lag_days": 30,
+          "from_price": 31500.0,
+          "to_price": 31500.0
+        }
+      },
+      "published_price_changes": {
+        "1주": 0.016129032258064502,
+        "1개월": 0.016129032258064502,
+        "3개월": 0.0,
+        "6개월": null,
+        "1년": null,
+        "직전관측": 0.016129032258064502
+      },
+      "published_change_basis": {
+        "직전관측": {
+          "from": "26.12.22",
+          "to": "26.12.23",
+          "from_price": 31000.0,
+          "to_price": 31500.0
+        },
+        "1주": {
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
+          "baseline_lag_days": 0,
+          "from_price": 31000.0,
+          "to_price": 31500.0
+        },
+        "1개월": {
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
+          "from_price": 31000.0,
+          "to_price": 31500.0
+        },
+        "3개월": {
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 31500.0,
-          "to_price": 31000.0
+          "to_price": 31500.0
         }
       },
       "last_trade": {
-        "label": "26.08.24",
-        "period_start": "2026-08-24",
-        "period_end": "2026-08-24",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 31500.0,
         "volume": 10000.0
       },
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": 31500.0,
         "low": 23000.0,
         "pos": 1.0,
         "basis": "confirmed_trades",
-        "end_label": "26.08.24",
+        "end_label": "26.12.23",
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 1,
       "excluded": [],
       "weighted_audit": null,
-      "alerts": [
-        "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
-        "마지막 거래 확인일 26.08.24; 최근 시장가격으로 간주 금지",
-        "거래 확인 기준 1개월 +21.2%"
-      ]
+      "alerts": []
     },
     {
       "key": "IKOC24",
@@ -871,12 +875,12 @@
       "instrument": "i-KOC24-29",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -884,7 +888,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -908,38 +912,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 25550.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -948,7 +952,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -965,12 +969,12 @@
       "instrument": "i-KOC25-30",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -978,7 +982,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1002,38 +1006,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 23900.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1042,7 +1046,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1059,12 +1063,12 @@
       "instrument": "i-KOC26-31",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -1072,7 +1076,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1096,38 +1100,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 23900.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1136,7 +1140,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1153,12 +1157,12 @@
       "instrument": "IKOC_TRD",
       "mode": "auto",
       "last": 31500.0,
-      "last_date": "2026-08-24",
-      "last_label": "26.08.24",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.08.24",
-        "period_start": "2026-08-24",
-        "period_end": "2026-08-24",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 31500.0,
         "volume": 10000.0
@@ -1166,93 +1170,109 @@
       "volume": 10000.0,
       "price_kind": "traded_close_weighted",
       "last_krw": 31500.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "IKOC 연물별 종가×거래량 가중평균 — 거래가 있었던 날만 점이 찍힘",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
         "1주": null,
-        "1개월": 0.21153846153846145,
+        "1개월": null,
         "3개월": null,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.0015898251192367763
+        "직전관측": 0.0
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.08.21",
-          "to": "26.08.24",
-          "from_price": 31450.0,
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "from_price": 31500.0,
           "to_price": 31500.0
         },
         "1주": {
-          "from": "26.07.24",
-          "to": "26.08.24",
-          "target": "2026-08-17",
-          "baseline_lag_days": 24,
-          "from_price": 26000.0,
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-12-16",
+          "baseline_lag_days": 114,
+          "from_price": 31500.0,
           "to_price": 31500.0
         },
         "1개월": {
-          "from": "26.07.24",
-          "to": "26.08.24",
-          "target": "2026-07-25",
-          "baseline_lag_days": 1,
-          "from_price": 26000.0,
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 91,
+          "from_price": 31500.0,
+          "to_price": 31500.0
+        },
+        "3개월": {
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-09-23",
+          "baseline_lag_days": 30,
+          "from_price": 31500.0,
           "to_price": 31500.0
         }
       },
       "published_price_changes": {
         "1주": null,
-        "1개월": 0.21153846153846145,
+        "1개월": null,
         "3개월": null,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.0015898251192367763
+        "직전관측": 0.0
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.08.21",
-          "to": "26.08.24",
-          "from_price": 31450.0,
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "from_price": 31500.0,
           "to_price": 31500.0
         },
         "1주": {
-          "from": "26.07.24",
-          "to": "26.08.24",
-          "target": "2026-08-17",
-          "baseline_lag_days": 24,
-          "from_price": 26000.0,
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-12-16",
+          "baseline_lag_days": 114,
+          "from_price": 31500.0,
           "to_price": 31500.0
         },
         "1개월": {
-          "from": "26.07.24",
-          "to": "26.08.24",
-          "target": "2026-07-25",
-          "baseline_lag_days": 1,
-          "from_price": 26000.0,
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 91,
+          "from_price": 31500.0,
+          "to_price": 31500.0
+        },
+        "3개월": {
+          "from": "26.08.24",
+          "to": "26.12.23",
+          "target": "2026-09-23",
+          "baseline_lag_days": 30,
+          "from_price": 31500.0,
           "to_price": 31500.0
         }
       },
       "last_trade": {
-        "label": "26.08.24",
-        "period_start": "2026-08-24",
-        "period_end": "2026-08-24",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 31500.0,
         "volume": 10000.0
       },
-      "n_points": 5,
+      "n_points": 6,
       "range_1y": {
         "high": 31500.0,
         "low": 23000.0,
         "pos": 1.0,
         "basis": "confirmed_trades",
-        "end_label": "26.08.24",
+        "end_label": "26.12.23",
         "covers_full_year": false
       },
-      "flat_run": 1,
+      "flat_run": 2,
       "excluded": [],
       "weighted_audit": {
         "method": "sum(vintage_close * positive_volume) / sum(positive_volume)",
@@ -1318,14 +1338,22 @@
               }
             ],
             "price": 31500.0
+          },
+          "26.12.23": {
+            "numerator": 315000000.0,
+            "volume": 10000.0,
+            "members": [
+              {
+                "key": "IKOC23",
+                "close": 31500.0,
+                "volume": 10000.0
+              }
+            ],
+            "price": 31500.0
           }
         }
       },
-      "alerts": [
-        "마지막 거래 확인일 26.08.24; 최근 시장가격으로 간주 금지",
-        "관측 지연 122일 (월값은 월말 기준 최소 경과일)",
-        "거래 확인 기준 1개월 +21.2%"
-      ]
+      "alerts": []
     },
     {
       "key": "KAU25",
@@ -1350,7 +1378,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1466,7 +1494,7 @@
       "alerts": [
         "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
         "마지막 거래 확인일 26.08.31; 최근 시장가격으로 간주 금지",
-        "관측 지연 113일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 114일 (월값은 월말 기준 최소 경과일)",
         "수집 중단: 26.09.02 이후 API 응답에 이 종목이 없음",
         "거래 확인 기준 1개월 +13.5%"
       ]
@@ -1480,120 +1508,120 @@
       "vintage": false,
       "instrument": "KAU26",
       "mode": "auto",
-      "last": 31650.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last": 32400.0,
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
-        "price": 31650.0,
-        "volume": 203877.0
+        "price": 32400.0,
+        "volume": 223875.0
       },
-      "volume": 203877.0,
+      "volume": 223875.0,
       "price_kind": "trade_confirmed_close",
-      "last_krw": 31650.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 32400.0,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
-        "1주": 0.0532445923460898,
-        "1개월": 0.07106598984771573,
-        "3개월": 0.04801324503311255,
+        "1주": 0.08180300500834714,
+        "1개월": 0.09830508474576272,
+        "3개월": 0.07462686567164178,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.029268292682926855
+        "직전관측": 0.023696682464454888
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
-          "from_price": 30750.0,
-          "to_price": 31650.0
+          "from": "26.12.22",
+          "to": "26.12.23",
+          "from_price": 31650.0,
+          "to_price": 32400.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
-          "from_price": 30050.0,
-          "to_price": 31650.0
+          "from_price": 29950.0,
+          "to_price": 32400.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
-          "from_price": 29550.0,
-          "to_price": 31650.0
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
+          "from_price": 29500.0,
+          "to_price": 32400.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
-          "from_price": 30200.0,
-          "to_price": 31650.0
+          "from_price": 30150.0,
+          "to_price": 32400.0
         }
       },
       "published_price_changes": {
-        "1주": 0.0532445923460898,
-        "1개월": 0.07106598984771573,
-        "3개월": 0.04801324503311255,
+        "1주": 0.08180300500834714,
+        "1개월": 0.09830508474576272,
+        "3개월": 0.07462686567164178,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.029268292682926855
+        "직전관측": 0.023696682464454888
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
-          "from_price": 30750.0,
-          "to_price": 31650.0
+          "from": "26.12.22",
+          "to": "26.12.23",
+          "from_price": 31650.0,
+          "to_price": 32400.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
-          "from_price": 30050.0,
-          "to_price": 31650.0
+          "from_price": 29950.0,
+          "to_price": 32400.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
-          "from_price": 29550.0,
-          "to_price": 31650.0
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
+          "from_price": 29500.0,
+          "to_price": 32400.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
-          "from_price": 30200.0,
-          "to_price": 31650.0
+          "from_price": 30150.0,
+          "to_price": 32400.0
         }
       },
       "last_trade": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
-        "price": 31650.0,
-        "volume": 203877.0
+        "price": 32400.0,
+        "volume": 223875.0
       },
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
-        "high": 31650.0,
+        "high": 32400.0,
         "low": 26000.0,
         "pos": 1.0,
         "basis": "confirmed_trades",
-        "end_label": "26.12.22",
+        "end_label": "26.12.23",
         "covers_full_year": false
       },
       "flat_run": 1,
@@ -1611,12 +1639,12 @@
       "instrument": "KAU27",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1624,7 +1652,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1648,38 +1676,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1688,7 +1716,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 77,
+      "flat_run": 78,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1705,12 +1733,12 @@
       "instrument": "KAU28",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1718,7 +1746,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1742,38 +1770,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1782,7 +1810,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 77,
+      "flat_run": 78,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1799,12 +1827,12 @@
       "instrument": "KAU29",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1812,7 +1840,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1836,38 +1864,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1876,7 +1904,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 77,
+      "flat_run": 78,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1893,12 +1921,12 @@
       "instrument": "KAU30",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1906,7 +1934,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1930,38 +1958,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1970,7 +1998,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 77,
+      "flat_run": 78,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2000,7 +2028,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 13500.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2084,7 +2112,7 @@
       "alerts": [
         "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
         "마지막 거래 확인일 26.08.21; 최근 시장가격으로 간주 금지",
-        "관측 지연 113일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 114일 (월값은 월말 기준 최소 경과일)",
         "수집 중단: 26.09.02 이후 API 응답에 이 종목이 없음"
       ]
     },
@@ -2098,12 +2126,12 @@
       "instrument": "KCU26",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2111,7 +2139,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2135,38 +2163,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 13500.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 120,
+      "n_points": 121,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2175,7 +2203,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2192,12 +2220,12 @@
       "instrument": "KOC21-26",
       "mode": "auto",
       "last": 29500.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 29500.0,
         "volume": 0.0
@@ -2205,7 +2233,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29500.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2229,40 +2257,40 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 29500.0,
           "to_price": 29500.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 29500.0,
           "to_price": 29500.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 29000.0,
           "to_price": 29500.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 19350.0,
           "to_price": 29500.0
         },
         "6개월": {
           "from": "26.03",
-          "to": "26.12.22",
-          "target": "2026-06-23",
-          "baseline_lag_days": 84,
+          "to": "26.12.23",
+          "target": "2026-06-24",
+          "baseline_lag_days": 85,
           "from_price": 10500.0,
           "to_price": 29500.0
         }
@@ -2275,7 +2303,7 @@
         "price": 29500.0,
         "volume": 22257.0
       },
-      "n_points": 122,
+      "n_points": 123,
       "range_1y": {
         "high": 29500.0,
         "low": 29500.0,
@@ -2284,7 +2312,7 @@
         "end_label": "26.12.14",
         "covers_full_year": false
       },
-      "flat_run": 7,
+      "flat_run": 8,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2303,12 +2331,12 @@
       "instrument": "KOC22-27",
       "mode": "auto",
       "last": 29400.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 29400.0,
         "volume": 0.0
@@ -2316,7 +2344,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29400.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2364,40 +2392,40 @@
       "published_price_changes": {
         "1주": 0.0,
         "1개월": 0.0,
-        "3개월": -0.003389830508474523,
+        "3개월": -0.006756756756756799,
         "6개월": null,
         "1년": null,
         "직전관측": 0.0
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 29400.0,
           "to_price": 29400.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 29400.0,
           "to_price": 29400.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 29400.0,
           "to_price": 29400.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
-          "from_price": 29500.0,
+          "from_price": 29600.0,
           "to_price": 29400.0
         }
       },
@@ -2409,7 +2437,7 @@
         "price": 29400.0,
         "volume": 20000.0
       },
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": 30000.0,
         "low": 11000.0,
@@ -2418,7 +2446,7 @@
         "end_label": "26.11.20",
         "covers_full_year": false
       },
-      "flat_run": 23,
+      "flat_run": 24,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2436,12 +2464,12 @@
       "instrument": "KOC23-28",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2449,7 +2477,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2473,38 +2501,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 24050.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2513,7 +2541,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2530,12 +2558,12 @@
       "instrument": "KOC24-29",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2543,7 +2571,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2567,31 +2595,31 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 26100.0,
           "to_price": 30450.0
@@ -2605,7 +2633,7 @@
         "price": 26100.0,
         "volume": 16017.0
       },
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": 26100.0,
         "low": 26100.0,
@@ -2614,7 +2642,7 @@
         "end_label": "26.09.08",
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2632,12 +2660,12 @@
       "instrument": "KOC25-30",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2645,7 +2673,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2669,31 +2697,31 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 25100.0,
           "to_price": 30450.0
@@ -2707,7 +2735,7 @@
         "price": 25100.0,
         "volume": 28983.0
       },
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": 25100.0,
         "low": 25100.0,
@@ -2716,7 +2744,7 @@
         "end_label": "26.09.08",
         "covers_full_year": false
       },
-      "flat_run": 52,
+      "flat_run": 53,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2734,12 +2762,12 @@
       "instrument": "KOC26-31",
       "mode": "auto",
       "last": 32300.0,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 32300.0,
         "volume": 0.0
@@ -2747,7 +2775,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 32300.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2771,38 +2799,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
+          "from": "26.12.22",
+          "to": "26.12.23",
           "from_price": 32300.0,
           "to_price": 32300.0
         },
         "1주": {
-          "from": "26.12.15",
-          "to": "26.12.22",
-          "target": "2026-12-15",
+          "from": "26.12.16",
+          "to": "26.12.23",
+          "target": "2026-12-16",
           "baseline_lag_days": 0,
           "from_price": 32300.0,
           "to_price": 32300.0
         },
         "1개월": {
-          "from": "26.11.20",
-          "to": "26.12.22",
-          "target": "2026-11-22",
-          "baseline_lag_days": 2,
+          "from": "26.11.23",
+          "to": "26.12.23",
+          "target": "2026-11-23",
+          "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 32300.0
         },
         "3개월": {
-          "from": "26.09.22",
-          "to": "26.12.22",
-          "target": "2026-09-22",
+          "from": "26.09.23",
+          "to": "26.12.23",
+          "target": "2026-09-23",
           "baseline_lag_days": 0,
           "from_price": 21300.0,
           "to_price": 32300.0
         }
       },
       "last_trade": null,
-      "n_points": 119,
+      "n_points": 120,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2811,7 +2839,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 7,
+      "flat_run": 8,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2841,7 +2869,7 @@
       "volume": 22257.0,
       "price_kind": "traded_close_weighted",
       "last_krw": 29500.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "KOC 연물별 종가×거래량 가중평균 — 거래가 있었던 날만 점이 찍힘",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3199,7 +3227,7 @@
       },
       "alerts": [
         "마지막 거래 확인일 26.12.14; 최근 시장가격으로 간주 금지",
-        "관측 지연 10일 (월값은 월말 기준 최소 경과일)"
+        "관측 지연 11일 (월값은 월말 기준 최소 경과일)"
       ]
     },
     {
@@ -3224,8 +3252,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 50413.35,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 50262.75,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "RGGI 경매 74 (2026-12-02) 낙찰가 · RGGI 보도자료 12/4·복수 보도 일치(사상 최고)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3292,8 +3320,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 109209.51999999999,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 109017.7,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "ICE UKA 선물 정산가 2026-12-14 (purelyenergy 집계·검색 확인, 원문 미열람)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3360,8 +3388,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 20085.0,
-      "fx_asof": "2026-12-23 ECB 기준환율(Frankfurter)",
+      "last_krw": 20025.0,
+      "fx_asof": "2026-12-24 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "기존 대표값(출처는 note 참조)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3398,7 +3426,7 @@
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
-        "관측 지연 177일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 178일 (월값은 월말 기준 최소 경과일)",
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
       ]
     }
@@ -3407,9 +3435,9 @@
     {
       "name": "KOC_TRD / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.9320695102685624,
+      "latest_quote_ratio": 0.9104938271604939,
       "comparable": false,
-      "basis": "KOC_TRD 26.12.14 / KAU26 26.12.22",
+      "basis": "KOC_TRD 26.12.14 / KAU26 26.12.23",
       "last_common_trade": {
         "label": "26.12.14",
         "value": 0.9833333333333333
@@ -3418,22 +3446,22 @@
     },
     {
       "name": "IKOC_TRD / KAU26",
-      "value": null,
-      "latest_quote_ratio": 0.995260663507109,
-      "comparable": false,
-      "basis": "IKOC_TRD 26.08.24 / KAU26 26.12.22",
+      "value": 0.9722222222222222,
+      "latest_quote_ratio": 0.9722222222222222,
+      "comparable": true,
+      "basis": "IKOC_TRD 26.12.23 / KAU26 26.12.23",
       "last_common_trade": {
-        "label": "26.08.21",
-        "value": 1.0661016949152542
+        "label": "26.12.23",
+        "value": 0.9722222222222222
       },
-      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
+      "note": "동일 관측일·거래 확인"
     },
     {
       "name": "KOC / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.9320695102685624,
+      "latest_quote_ratio": 0.9104938271604939,
       "comparable": false,
-      "basis": "KOC 26.12.22 / KAU26 26.12.22",
+      "basis": "KOC 26.12.23 / KAU26 26.12.23",
       "last_common_trade": {
         "label": "26.12.14",
         "value": 0.9833333333333333
@@ -3443,18 +3471,18 @@
     {
       "name": "KCU26 / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.9620853080568721,
+      "latest_quote_ratio": 0.9398148148148148,
       "comparable": false,
-      "basis": "KCU26 26.12.22 / KAU26 26.12.22",
+      "basis": "KCU26 26.12.23 / KAU26 26.12.23",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "KAU26 / KAU25",
       "value": null,
-      "latest_quote_ratio": 1.0747028862478778,
+      "latest_quote_ratio": 1.100169779286927,
       "comparable": false,
-      "basis": "KAU26 26.12.22 / KAU25 26.09.02",
+      "basis": "KAU26 26.12.23 / KAU25 26.09.02",
       "last_common_trade": {
         "label": "26.08.31",
         "value": 0.9813242784380306
@@ -3464,42 +3492,42 @@
     {
       "name": "KAU26 / EU_ETS",
       "value": null,
-      "latest_quote_ratio": 0.2642056005409996,
+      "latest_quote_ratio": 0.2706557990009794,
       "comparable": false,
-      "basis": "KAU26 26.12.22 / EU_ETS 26.08",
+      "basis": "KAU26 26.12.23 / EU_ETS 26.08",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "CORSIA / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.5563301737756715,
+      "latest_quote_ratio": 0.5377083333333333,
       "comparable": false,
-      "basis": "CORSIA 26.12.22 / KAU26 26.12.22",
+      "basis": "CORSIA 26.12.23 / KAU26 26.12.23",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "VCM / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.6345971563981042,
+      "latest_quote_ratio": 0.6180555555555556,
       "comparable": false,
-      "basis": "VCM 26.06 / KAU26 26.12.22",
+      "basis": "VCM 26.06 / KAU26 26.12.23",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "CORSIA / CORSIA_ABX",
-      "value": null,
-      "latest_quote_ratio": 0.9850187265917606,
-      "comparable": false,
-      "basis": "CORSIA 26.12.22 / CORSIA_ABX 26.12.23",
+      "value": 0.9775280898876404,
+      "latest_quote_ratio": 0.9775280898876404,
+      "comparable": true,
+      "basis": "CORSIA 26.12.23 / CORSIA_ABX 26.12.23",
       "last_common_trade": {
-        "label": "26.12.22",
-        "value": 0.9850187265917604
+        "label": "26.12.23",
+        "value": 0.9775280898876405
       },
-      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
+      "note": "동일 관측일·거래 확인"
     }
   ],
-  "source_sha256": "6a1031e61b2b5e924584da94644a5b37966d795c005af98293415b2fac9b47c6"
+  "source_sha256": "13d785a58153f65a95e56be20d190e59dd28d1b67602f4e654e879d6915ee0bd"
 }
