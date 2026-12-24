@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-24",
-  "source_updated": "2026-12-24 01:37 KST",
+  "source_updated": "2026-12-24 14:18 KST",
   "fx": {
     "USD": 1339,
     "EUR": 1429,
@@ -232,12 +232,12 @@
       "instrument": "CORSIA_ABX",
       "mode": "auto",
       "last": 13.35,
-      "last_date": "2026-12-22",
-      "last_label": "26.12.22",
+      "last_date": "2026-12-23",
+      "last_label": "26.12.23",
       "observation": {
-        "label": "26.12.22",
-        "period_start": "2026-12-22",
-        "period_end": "2026-12-22",
+        "label": "26.12.23",
+        "period_start": "2026-12-23",
+        "period_end": "2026-12-23",
         "precision": "day",
         "price": 13.35,
         "volume": null
@@ -256,13 +256,13 @@
         "3개월": null,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.0022522522522521182
+        "직전관측": 0.0
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
-          "from_price": 13.32,
+          "from": "26.12.22",
+          "to": "26.12.23",
+          "from_price": 13.35,
           "to_price": 13.35
         }
       },
@@ -272,27 +272,27 @@
         "3개월": null,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.0022522522522521182
+        "직전관측": 0.0
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.21",
-          "to": "26.12.22",
-          "from_price": 13.32,
+          "from": "26.12.22",
+          "to": "26.12.23",
+          "from_price": 13.35,
           "to_price": 13.35
         }
       },
       "last_trade": null,
-      "n_points": 3,
+      "n_points": 4,
       "range_1y": {
         "high": 13.35,
         "low": 13.32,
         "pos": 1.0,
         "basis": "published_quotes",
-        "end_label": "26.12.22",
+        "end_label": "26.12.23",
         "covers_full_year": false
       },
-      "flat_run": 1,
+      "flat_run": 2,
       "excluded": [],
       "weighted_audit": null,
       "alerts": []
@@ -3490,16 +3490,16 @@
     },
     {
       "name": "CORSIA / CORSIA_ABX",
-      "value": 0.9850187265917606,
+      "value": null,
       "latest_quote_ratio": 0.9850187265917606,
-      "comparable": true,
-      "basis": "CORSIA 26.12.22 / CORSIA_ABX 26.12.22",
+      "comparable": false,
+      "basis": "CORSIA 26.12.22 / CORSIA_ABX 26.12.23",
       "last_common_trade": {
         "label": "26.12.22",
         "value": 0.9850187265917604
       },
-      "note": "동일 관측일·거래 확인"
+      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "46bcc7501e5ea7b60f3b7a67ab6bb2933e0c872683cd709327ae0cca604e13b0"
+  "source_sha256": "6a1031e61b2b5e924584da94644a5b37966d795c005af98293415b2fac9b47c6"
 }
