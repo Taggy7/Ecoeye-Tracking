@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-25",
-  "source_updated": "2026-12-25 01:29 KST",
+  "source_updated": "2026-12-25 14:01 KST",
   "fx": {
     "USD": 1335,
     "EUR": 1428,
@@ -232,12 +232,12 @@
       "instrument": "CORSIA_ABX",
       "mode": "auto",
       "last": 13.35,
-      "last_date": "2026-12-23",
-      "last_label": "26.12.23",
+      "last_date": "2026-12-24",
+      "last_label": "26.12.24",
       "observation": {
-        "label": "26.12.23",
-        "period_start": "2026-12-23",
-        "period_end": "2026-12-23",
+        "label": "26.12.24",
+        "period_start": "2026-12-24",
+        "period_end": "2026-12-24",
         "precision": "day",
         "price": 13.35,
         "volume": null
@@ -260,8 +260,8 @@
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.22",
-          "to": "26.12.23",
+          "from": "26.12.23",
+          "to": "26.12.24",
           "from_price": 13.35,
           "to_price": 13.35
         }
@@ -276,23 +276,23 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.22",
-          "to": "26.12.23",
+          "from": "26.12.23",
+          "to": "26.12.24",
           "from_price": 13.35,
           "to_price": 13.35
         }
       },
       "last_trade": null,
-      "n_points": 4,
+      "n_points": 5,
       "range_1y": {
         "high": 13.35,
         "low": 13.32,
         "pos": 1.0,
         "basis": "published_quotes",
-        "end_label": "26.12.23",
+        "end_label": "26.12.24",
         "covers_full_year": false
       },
-      "flat_run": 2,
+      "flat_run": 3,
       "excluded": [],
       "weighted_audit": null,
       "alerts": []
@@ -3518,16 +3518,16 @@
     },
     {
       "name": "CORSIA / CORSIA_ABX",
-      "value": 0.9775280898876404,
+      "value": null,
       "latest_quote_ratio": 0.9775280898876404,
-      "comparable": true,
-      "basis": "CORSIA 26.12.23 / CORSIA_ABX 26.12.23",
+      "comparable": false,
+      "basis": "CORSIA 26.12.23 / CORSIA_ABX 26.12.24",
       "last_common_trade": {
         "label": "26.12.23",
         "value": 0.9775280898876405
       },
-      "note": "동일 관측일·거래 확인"
+      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "13d785a58153f65a95e56be20d190e59dd28d1b67602f4e654e879d6915ee0bd"
+  "source_sha256": "ea1790c7c725bd1271c90d6162fea668e02550f475e0fb5856462340cd5c4b06"
 }
