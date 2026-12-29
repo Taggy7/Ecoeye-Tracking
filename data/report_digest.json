@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-29",
-  "source_updated": "2026-12-29 05:00 KST",
+  "source_updated": "2026-12-29 15:19 KST",
   "fx": {
     "USD": 1339,
     "EUR": 1430,
@@ -152,12 +152,12 @@
       "instrument": "CORSIA",
       "mode": "auto",
       "last": 13.05,
-      "last_date": "2026-12-25",
-      "last_label": "26.12.25",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.25",
-        "period_start": "2026-12-25",
-        "period_end": "2026-12-25",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 13.05,
         "volume": null
@@ -171,7 +171,7 @@
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": "26.12.18",
       "changes": {
-        "1주": -0.011363636363636243,
+        "1주": -0.0076045627376425395,
         "1개월": null,
         "3개월": null,
         "6개월": null,
@@ -180,22 +180,22 @@
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.24",
-          "to": "26.12.25",
+          "from": "26.12.25",
+          "to": "26.12.28",
           "from_price": 13.05,
           "to_price": 13.05
         },
         "1주": {
-          "from": "26.12.18",
-          "to": "26.12.25",
-          "target": "2026-12-18",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
-          "from_price": 13.2,
+          "from_price": 13.15,
           "to_price": 13.05
         }
       },
       "published_price_changes": {
-        "1주": -0.011363636363636243,
+        "1주": -0.0076045627376425395,
         "1개월": null,
         "3개월": null,
         "6개월": null,
@@ -204,31 +204,31 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.24",
-          "to": "26.12.25",
+          "from": "26.12.25",
+          "to": "26.12.28",
           "from_price": 13.05,
           "to_price": 13.05
         },
         "1주": {
-          "from": "26.12.18",
-          "to": "26.12.25",
-          "target": "2026-12-18",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
-          "from_price": 13.2,
+          "from_price": 13.15,
           "to_price": 13.05
         }
       },
       "last_trade": null,
-      "n_points": 6,
+      "n_points": 7,
       "range_1y": {
         "high": 13.2,
         "low": 13.05,
         "pos": 0.0,
         "basis": "published_quotes",
-        "end_label": "26.12.25",
+        "end_label": "26.12.28",
         "covers_full_year": false
       },
-      "flat_run": 3,
+      "flat_run": 4,
       "excluded": [
         {
           "label": "26.12",
@@ -495,12 +495,12 @@
       "instrument": "i-KCU26",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -532,38 +532,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 22550.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -572,7 +572,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -589,12 +589,12 @@
       "instrument": "i-KOC21-26",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -626,38 +626,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 23800.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -666,7 +666,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -683,12 +683,12 @@
       "instrument": "i-KOC22-27",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -720,38 +720,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 24300.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -760,7 +760,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -777,12 +777,12 @@
       "instrument": "i-KOC23-28",
       "mode": "auto",
       "last": 31500.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 31500.0,
         "volume": 0.0
@@ -845,32 +845,32 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 31500.0,
           "to_price": 31500.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 31000.0,
           "to_price": 31500.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 31000.0,
           "to_price": 31500.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 31500.0,
           "to_price": 31500.0
         }
@@ -883,7 +883,7 @@
         "price": 31500.0,
         "volume": 10000.0
       },
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": 31500.0,
         "low": 23000.0,
@@ -892,7 +892,7 @@
         "end_label": "26.12.23",
         "covers_full_year": false
       },
-      "flat_run": 2,
+      "flat_run": 3,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -909,12 +909,12 @@
       "instrument": "i-KOC24-29",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -946,38 +946,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 25550.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -986,7 +986,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1003,12 +1003,12 @@
       "instrument": "i-KOC25-30",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -1040,38 +1040,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 23900.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1080,7 +1080,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1097,12 +1097,12 @@
       "instrument": "i-KOC26-31",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -1134,38 +1134,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 23900.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1174,7 +1174,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1542,127 +1542,127 @@
       "vintage": false,
       "instrument": "KAU26",
       "mode": "auto",
-      "last": 32950.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last": 33100.0,
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
-        "price": 32950.0,
-        "volume": 241942.0
+        "price": 33100.0,
+        "volume": 63051.0
       },
-      "volume": 241942.0,
+      "volume": 63051.0,
       "price_kind": "trade_confirmed_close",
-      "last_krw": 32950.0,
+      "last_krw": 33100.0,
       "fx_asof": "2026-12-28 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
       "source_since": null,
       "changes": {
-        "1주": 0.09468438538205981,
-        "1개월": 0.12457337883959041,
-        "3개월": 0.09286898839137647,
+        "1주": 0.07642276422764227,
+        "1개월": 0.12585034013605445,
+        "3개월": 0.10702341137123739,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.016975308641975273
+        "직전관측": 0.004552352048558417
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
-          "from_price": 32400.0,
-          "to_price": 32950.0
+          "from": "26.12.24",
+          "to": "26.12.28",
+          "from_price": 32950.0,
+          "to_price": 33100.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
-          "from_price": 30100.0,
-          "to_price": 32950.0
+          "from_price": 30750.0,
+          "to_price": 33100.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
-          "from_price": 29300.0,
-          "to_price": 32950.0
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
+          "from_price": 29400.0,
+          "to_price": 33100.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
-          "from_price": 30150.0,
-          "to_price": 32950.0
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
+          "from_price": 29900.0,
+          "to_price": 33100.0
         }
       },
       "published_price_changes": {
-        "1주": 0.09468438538205981,
-        "1개월": 0.12457337883959041,
-        "3개월": 0.09286898839137647,
+        "1주": 0.07642276422764227,
+        "1개월": 0.12585034013605445,
+        "3개월": 0.10702341137123739,
         "6개월": null,
         "1년": null,
-        "직전관측": 0.016975308641975273
+        "직전관측": 0.004552352048558417
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
-          "from_price": 32400.0,
-          "to_price": 32950.0
+          "from": "26.12.24",
+          "to": "26.12.28",
+          "from_price": 32950.0,
+          "to_price": 33100.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
-          "from_price": 30100.0,
-          "to_price": 32950.0
+          "from_price": 30750.0,
+          "to_price": 33100.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
-          "from_price": 29300.0,
-          "to_price": 32950.0
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
+          "from_price": 29400.0,
+          "to_price": 33100.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
-          "from_price": 30150.0,
-          "to_price": 32950.0
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
+          "from_price": 29900.0,
+          "to_price": 33100.0
         }
       },
       "last_trade": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
-        "price": 32950.0,
-        "volume": 241942.0
+        "price": 33100.0,
+        "volume": 63051.0
       },
-      "n_points": 123,
+      "n_points": 124,
       "range_1y": {
-        "high": 32950.0,
+        "high": 33100.0,
         "low": 26000.0,
         "pos": 1.0,
         "basis": "confirmed_trades",
-        "end_label": "26.12.24",
+        "end_label": "26.12.28",
         "covers_full_year": false
       },
       "flat_run": 1,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
-        "거래 확인 기준 1개월 +12.5%"
+        "거래 확인 기준 1개월 +12.6%"
       ]
     },
     {
@@ -1675,12 +1675,12 @@
       "instrument": "KAU27",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1712,38 +1712,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1752,7 +1752,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 79,
+      "flat_run": 80,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1769,12 +1769,12 @@
       "instrument": "KAU28",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1806,38 +1806,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1846,7 +1846,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 79,
+      "flat_run": 80,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1863,12 +1863,12 @@
       "instrument": "KAU29",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1900,38 +1900,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -1940,7 +1940,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 79,
+      "flat_run": 80,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -1957,12 +1957,12 @@
       "instrument": "KAU30",
       "mode": "auto",
       "last": 29450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 29450.0,
         "volume": 0.0
@@ -1994,38 +1994,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 29450.0,
           "to_price": 29450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 29450.0,
           "to_price": 29450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2034,7 +2034,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 79,
+      "flat_run": 80,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2162,12 +2162,12 @@
       "instrument": "KCU26",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2199,38 +2199,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 13500.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 122,
+      "n_points": 123,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2239,7 +2239,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2256,12 +2256,12 @@
       "instrument": "KOC21-26",
       "mode": "auto",
       "last": 29500.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 29500.0,
         "volume": 0.0
@@ -2286,47 +2286,47 @@
       "published_price_changes": {
         "1주": 0.0,
         "1개월": 0.01724137931034475,
-        "3개월": 0.524547803617571,
+        "3개월": 0.388235294117647,
         "6개월": null,
         "1년": null,
         "직전관측": 0.0
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 29500.0,
           "to_price": 29500.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 29500.0,
           "to_price": 29500.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 29000.0,
           "to_price": 29500.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
-          "from_price": 19350.0,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
+          "from_price": 21250.0,
           "to_price": 29500.0
         },
         "6개월": {
           "from": "26.03",
-          "to": "26.12.24",
-          "target": "2026-06-25",
-          "baseline_lag_days": 86,
+          "to": "26.12.28",
+          "target": "2026-06-29",
+          "baseline_lag_days": 90,
           "from_price": 10500.0,
           "to_price": 29500.0
         }
@@ -2339,7 +2339,7 @@
         "price": 29500.0,
         "volume": 22257.0
       },
-      "n_points": 124,
+      "n_points": 125,
       "range_1y": {
         "high": 29500.0,
         "low": 29500.0,
@@ -2348,7 +2348,7 @@
         "end_label": "26.12.14",
         "covers_full_year": false
       },
-      "flat_run": 9,
+      "flat_run": 10,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2367,12 +2367,12 @@
       "instrument": "KOC22-27",
       "mode": "auto",
       "last": 29400.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 29400.0,
         "volume": 0.0
@@ -2435,32 +2435,32 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 29400.0,
           "to_price": 29400.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 29400.0,
           "to_price": 29400.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 29400.0,
           "to_price": 29400.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 29600.0,
           "to_price": 29400.0
         }
@@ -2473,7 +2473,7 @@
         "price": 29400.0,
         "volume": 20000.0
       },
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": 30000.0,
         "low": 11000.0,
@@ -2482,7 +2482,7 @@
         "end_label": "26.11.20",
         "covers_full_year": false
       },
-      "flat_run": 25,
+      "flat_run": 26,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2500,12 +2500,12 @@
       "instrument": "KOC23-28",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2537,38 +2537,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 24050.0,
           "to_price": 30450.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2577,7 +2577,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2594,12 +2594,12 @@
       "instrument": "KOC24-29",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2631,32 +2631,32 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 26100.0,
           "to_price": 30450.0
         }
@@ -2669,7 +2669,7 @@
         "price": 26100.0,
         "volume": 16017.0
       },
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": 26100.0,
         "low": 26100.0,
@@ -2678,7 +2678,7 @@
         "end_label": "26.09.08",
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2696,12 +2696,12 @@
       "instrument": "KOC25-30",
       "mode": "auto",
       "last": 30450.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 30450.0,
         "volume": 0.0
@@ -2733,32 +2733,32 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 30450.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 25100.0,
           "to_price": 30450.0
         }
@@ -2771,7 +2771,7 @@
         "price": 25100.0,
         "volume": 28983.0
       },
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": 25100.0,
         "low": 25100.0,
@@ -2780,7 +2780,7 @@
         "end_label": "26.09.08",
         "covers_full_year": false
       },
-      "flat_run": 54,
+      "flat_run": 55,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -2798,12 +2798,12 @@
       "instrument": "KOC26-31",
       "mode": "auto",
       "last": 32300.0,
-      "last_date": "2026-12-24",
-      "last_label": "26.12.24",
+      "last_date": "2026-12-28",
+      "last_label": "26.12.28",
       "observation": {
-        "label": "26.12.24",
-        "period_start": "2026-12-24",
-        "period_end": "2026-12-24",
+        "label": "26.12.28",
+        "period_start": "2026-12-28",
+        "period_end": "2026-12-28",
         "precision": "day",
         "price": 32300.0,
         "volume": 0.0
@@ -2835,38 +2835,38 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.23",
-          "to": "26.12.24",
+          "from": "26.12.24",
+          "to": "26.12.28",
           "from_price": 32300.0,
           "to_price": 32300.0
         },
         "1주": {
-          "from": "26.12.17",
-          "to": "26.12.24",
-          "target": "2026-12-17",
+          "from": "26.12.21",
+          "to": "26.12.28",
+          "target": "2026-12-21",
           "baseline_lag_days": 0,
           "from_price": 32300.0,
           "to_price": 32300.0
         },
         "1개월": {
-          "from": "26.11.24",
-          "to": "26.12.24",
-          "target": "2026-11-24",
-          "baseline_lag_days": 0,
+          "from": "26.11.27",
+          "to": "26.12.28",
+          "target": "2026-11-28",
+          "baseline_lag_days": 1,
           "from_price": 30450.0,
           "to_price": 32300.0
         },
         "3개월": {
-          "from": "26.09.23",
-          "to": "26.12.24",
-          "target": "2026-09-24",
-          "baseline_lag_days": 1,
+          "from": "26.09.28",
+          "to": "26.12.28",
+          "target": "2026-09-28",
+          "baseline_lag_days": 0,
           "from_price": 21300.0,
           "to_price": 32300.0
         }
       },
       "last_trade": null,
-      "n_points": 121,
+      "n_points": 122,
       "range_1y": {
         "high": null,
         "low": null,
@@ -2875,7 +2875,7 @@
         "end_label": null,
         "covers_full_year": false
       },
-      "flat_run": 9,
+      "flat_run": 10,
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
@@ -3471,9 +3471,9 @@
     {
       "name": "KOC_TRD / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.8952959028831563,
+      "latest_quote_ratio": 0.8912386706948641,
       "comparable": false,
-      "basis": "KOC_TRD 26.12.14 / KAU26 26.12.24",
+      "basis": "KOC_TRD 26.12.14 / KAU26 26.12.28",
       "last_common_trade": {
         "label": "26.12.14",
         "value": 0.9833333333333333
@@ -3483,9 +3483,9 @@
     {
       "name": "IKOC_TRD / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.9559939301972686,
+      "latest_quote_ratio": 0.9516616314199395,
       "comparable": false,
-      "basis": "IKOC_TRD 26.12.23 / KAU26 26.12.24",
+      "basis": "IKOC_TRD 26.12.23 / KAU26 26.12.28",
       "last_common_trade": {
         "label": "26.12.23",
         "value": 0.9722222222222222
@@ -3495,9 +3495,9 @@
     {
       "name": "KOC / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.8952959028831563,
+      "latest_quote_ratio": 0.8912386706948641,
       "comparable": false,
-      "basis": "KOC 26.12.24 / KAU26 26.12.24",
+      "basis": "KOC 26.12.28 / KAU26 26.12.28",
       "last_common_trade": {
         "label": "26.12.14",
         "value": 0.9833333333333333
@@ -3507,18 +3507,18 @@
     {
       "name": "KCU26 / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.9241274658573596,
+      "latest_quote_ratio": 0.9199395770392749,
       "comparable": false,
-      "basis": "KCU26 26.12.24 / KAU26 26.12.24",
+      "basis": "KCU26 26.12.28 / KAU26 26.12.28",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "KAU26 / KAU25",
       "value": null,
-      "latest_quote_ratio": 1.1188455008488964,
+      "latest_quote_ratio": 1.1239388794567062,
       "comparable": false,
-      "basis": "KAU26 26.12.24 / KAU25 26.09.02",
+      "basis": "KAU26 26.12.28 / KAU25 26.09.02",
       "last_common_trade": {
         "label": "26.08.31",
         "value": 0.9813242784380306
@@ -3528,42 +3528,42 @@
     {
       "name": "KAU26 / EU_ETS",
       "value": null,
-      "latest_quote_ratio": 0.274865299319552,
+      "latest_quote_ratio": 0.27611658292798696,
       "comparable": false,
-      "basis": "KAU26 26.12.24 / EU_ETS 26.08",
+      "basis": "KAU26 26.12.28 / EU_ETS 26.08",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "CORSIA / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.5303171471927163,
+      "latest_quote_ratio": 0.5279138972809668,
       "comparable": false,
-      "basis": "CORSIA 26.12.25 / KAU26 26.12.24",
+      "basis": "CORSIA 26.12.28 / KAU26 26.12.28",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "VCM / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.6095599393019727,
+      "latest_quote_ratio": 0.606797583081571,
       "comparable": false,
-      "basis": "VCM 26.06 / KAU26 26.12.24",
+      "basis": "VCM 26.06 / KAU26 26.12.28",
       "last_common_trade": null,
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     },
     {
       "name": "CORSIA / CORSIA_ABX",
-      "value": null,
+      "value": 0.9775280898876406,
       "latest_quote_ratio": 0.9775280898876406,
-      "comparable": false,
-      "basis": "CORSIA 26.12.25 / CORSIA_ABX 26.12.28",
+      "comparable": true,
+      "basis": "CORSIA 26.12.28 / CORSIA_ABX 26.12.28",
       "last_common_trade": {
-        "label": "26.12.24",
+        "label": "26.12.28",
         "value": 0.9775280898876405
       },
-      "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
+      "note": "동일 관측일·거래 확인"
     }
   ],
-  "source_sha256": "8bff128c0f3b2078310eac4406c18a38af3a0f8624ebbb28a1ffca31d2b93a01"
+  "source_sha256": "184485fd04de9f6ec58cf3494c18dc9b77879b309700b77e614bc9c931812c15"
 }
