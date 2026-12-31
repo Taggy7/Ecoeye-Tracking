@@ -1,14 +1,14 @@
 {
   "schema_version": 3,
-  "as_of": "2026-12-31",
-  "source_updated": "2026-12-31 14:28 KST",
+  "as_of": "2027-01-01",
+  "source_updated": "2027-01-01 02:11 KST",
   "fx": {
-    "USD": 1333,
-    "EUR": 1413,
-    "GBP": 1693,
-    "CNY": 200
+    "USD": 1328,
+    "EUR": 1406,
+    "GBP": 1688,
+    "CNY": 199
   },
-  "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+  "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
   "warnings": [],
   "indicators": [
     {
@@ -33,8 +33,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 43829.04,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 43664.64000000001,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "CA-퀘벡 공동경매 #49 (2026-11-18) 현재빈티지 정산가 · CARB 요약보고서·복수 보도 일치",
       "source_scope": "latest_status_only_not_per_observation",
@@ -96,8 +96,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 17874.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 17784.63,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "상하이환경에너지거래소 CEA 종가 2026-12-16 (중성탄회 zsbu·검색 확인) · 대조: 12/8 91.07(21财经)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -159,8 +159,8 @@
       },
       "volume": null,
       "price_kind": "published_quote",
-      "last_krw": 17528.95,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 17463.2,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "ICE CORSIA EEU(2024-26) 선물 12월물 정산가 — eSignal 지연시세",
       "source_scope": "latest_status_only_not_per_observation",
@@ -193,7 +193,7 @@
         "end_label": "26.12",
         "covers_full_year": false
       },
-      "flat_run": 1,
+      "flat_run": 2,
       "excluded": [],
       "weighted_audit": null,
       "alerts": []
@@ -220,8 +220,8 @@
       },
       "volume": null,
       "price_kind": "published_quote",
-      "last_krw": 17795.55,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 17728.8,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "Abaxx CP1(CORSIA Phase One) 선물 12월물 정산가 — 거래소 일일 SPAN 파일",
       "source_scope": "latest_status_only_not_per_observation",
@@ -311,8 +311,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 114608.43,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 114040.66,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "ICE EUA Dec26 선물 정산가 2026-12-15 (purelyenergy 집계·검색 확인, 원문 미열람) · 대조: EEX 경매 12/14 80.86, 12/8 83.37",
       "source_scope": "latest_status_only_not_per_observation",
@@ -375,7 +375,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 22550.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -436,7 +436,7 @@
       "weighted_audit": null,
       "alerts": [
         "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
-        "관측 지연 120일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 121일 (월값은 월말 기준 최소 경과일)",
         "수집 중단: 26.09.02 이후 API 응답에 이 종목이 없음"
       ]
     },
@@ -463,7 +463,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -565,7 +565,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -667,7 +667,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -769,7 +769,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 31500.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -910,7 +910,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1012,7 +1012,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1114,7 +1114,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1216,7 +1216,7 @@
       "volume": 10000.0,
       "price_kind": "traded_close_weighted",
       "last_krw": 31500.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "IKOC 연물별 종가×거래량 가중평균 — 거래가 있었던 날만 점이 찍힘",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1401,7 +1401,7 @@
       },
       "alerts": [
         "마지막 거래 확인일 26.12.23; 최근 시장가격으로 간주 금지",
-        "관측 지연 8일 (월값은 월말 기준 최소 경과일)"
+        "관측 지연 9일 (월값은 월말 기준 최소 경과일)"
       ]
     },
     {
@@ -1427,7 +1427,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1543,7 +1543,7 @@
       "alerts": [
         "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
         "마지막 거래 확인일 26.08.31; 최근 시장가격으로 간주 금지",
-        "관측 지연 120일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 121일 (월값은 월말 기준 최소 경과일)",
         "수집 중단: 26.09.02 이후 API 응답에 이 종목이 없음",
         "거래 확인 기준 1개월 +13.5%"
       ]
@@ -1571,7 +1571,7 @@
       "volume": 181695.0,
       "price_kind": "trade_confirmed_close",
       "last_krw": 33800.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1711,7 +1711,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1813,7 +1813,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -1915,7 +1915,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2017,7 +2017,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2119,7 +2119,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 13500.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2203,7 +2203,7 @@
       "alerts": [
         "거래량 0: 거래 없는 기준가격; 가격 변경을 실거래 상승·하락으로 해석 금지",
         "마지막 거래 확인일 26.08.21; 최근 시장가격으로 간주 금지",
-        "관측 지연 120일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 121일 (월값은 월말 기준 최소 경과일)",
         "수집 중단: 26.09.02 이후 API 응답에 이 종목이 없음"
       ]
     },
@@ -2230,7 +2230,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2332,7 +2332,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29500.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2443,7 +2443,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 29400.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2584,7 +2584,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2686,7 +2686,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2796,7 +2796,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 30450.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -2906,7 +2906,7 @@
       "volume": 0.0,
       "price_kind": "reference_no_trade",
       "last_krw": 32300.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "공공데이터포털 일반상품시세정보(KRX 배출권시장)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3008,7 +3008,7 @@
       "volume": 22257.0,
       "price_kind": "traded_close_weighted",
       "last_krw": 29500.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": null,
       "source": "KOC 연물별 종가×거래량 가중평균 — 거래가 있었던 날만 점이 찍힘",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3366,7 +3366,7 @@
       },
       "alerts": [
         "마지막 거래 확인일 26.12.14; 최근 시장가격으로 간주 금지",
-        "관측 지연 17일 (월값은 월말 기준 최소 경과일)"
+        "관측 지연 18일 (월값은 월말 기준 최소 경과일)"
       ]
     },
     {
@@ -3391,8 +3391,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 51347.16,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 51154.560000000005,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "RGGI 경매 74 (2026-12-02) 낙찰가 · RGGI 보도자료 12/4·복수 보도 일치(사상 최고)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3454,8 +3454,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 100191.74,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 99895.84,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "ICE UKA 선물 정산가 2026-12-14 (purelyenergy 집계·검색 확인, 원문 미열람)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3517,8 +3517,8 @@
       },
       "volume": null,
       "price_kind": "manual_quote",
-      "last_krw": 19995.0,
-      "fx_asof": "2026-12-30 ECB 기준환율(Frankfurter)",
+      "last_krw": 19920.0,
+      "fx_asof": "2026-12-31 ECB 기준환율(Frankfurter)",
       "fx_basis": "latest_snapshot_not_historical",
       "source": "기존 대표값(출처는 note 참조)",
       "source_scope": "latest_status_only_not_per_observation",
@@ -3555,7 +3555,7 @@
       "excluded": [],
       "weighted_audit": null,
       "alerts": [
-        "관측 지연 184일 (월값은 월말 기준 최소 경과일)",
+        "관측 지연 185일 (월값은 월말 기준 최소 경과일)",
         "관측별 출처·상품 일치 미확인: 기간 수익률 계산 제외"
       ]
     }
@@ -3621,7 +3621,7 @@
     {
       "name": "KAU26 / EU_ETS",
       "value": null,
-      "latest_quote_ratio": 0.2949172238028215,
+      "latest_quote_ratio": 0.2963855172356947,
       "comparable": false,
       "basis": "KAU26 26.12.29 / EU_ETS 26.12",
       "last_common_trade": null,
@@ -3630,7 +3630,7 @@
     {
       "name": "CORSIA / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.5186079881656805,
+      "latest_quote_ratio": 0.5166627218934912,
       "comparable": false,
       "basis": "CORSIA 26.12 / KAU26 26.12.29",
       "last_common_trade": null,
@@ -3639,7 +3639,7 @@
     {
       "name": "VCM / KAU26",
       "value": null,
-      "latest_quote_ratio": 0.5915680473372781,
+      "latest_quote_ratio": 0.5893491124260355,
       "comparable": false,
       "basis": "VCM 26.06 / KAU26 26.12.29",
       "last_common_trade": null,
@@ -3653,10 +3653,10 @@
       "basis": "CORSIA 26.12 / CORSIA_ABX 26.12.30",
       "last_common_trade": {
         "label": "26.12.30",
-        "value": 0.9775280898876405
+        "value": 0.9850187265917604
       },
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "23064400a71cfbbb49bdf2e2266f8a0dff93443363d4766cd007750cb65e621b"
+  "source_sha256": "5e5a1df65c6bc7ed6e8b3ef8a3e78afad44d0b5a235f2f51d9463e0db43e95ee"
 }
