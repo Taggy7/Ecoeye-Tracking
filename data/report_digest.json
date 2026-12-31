@@ -1,7 +1,7 @@
 {
   "schema_version": 3,
   "as_of": "2026-12-31",
-  "source_updated": "2026-12-31 01:59 KST",
+  "source_updated": "2026-12-31 14:28 KST",
   "fx": {
     "USD": 1333,
     "EUR": 1413,
@@ -184,7 +184,7 @@
       },
       "published_change_basis": {},
       "last_trade": null,
-      "n_points": 9,
+      "n_points": 10,
       "range_1y": {
         "high": 13.2,
         "low": 13.05,
@@ -208,12 +208,12 @@
       "instrument": "CORSIA_ABX",
       "mode": "auto",
       "last": 13.35,
-      "last_date": "2026-12-29",
-      "last_label": "26.12.29",
+      "last_date": "2026-12-30",
+      "last_label": "26.12.30",
       "observation": {
-        "label": "26.12.29",
-        "period_start": "2026-12-29",
-        "period_end": "2026-12-29",
+        "label": "26.12.30",
+        "period_start": "2026-12-30",
+        "period_end": "2026-12-30",
         "precision": "day",
         "price": 13.35,
         "volume": null
@@ -236,15 +236,15 @@
       },
       "change_basis": {
         "직전관측": {
-          "from": "26.12.28",
-          "to": "26.12.29",
+          "from": "26.12.29",
+          "to": "26.12.30",
           "from_price": 13.35,
           "to_price": 13.35
         },
         "1주": {
-          "from": "26.12.22",
-          "to": "26.12.29",
-          "target": "2026-12-22",
+          "from": "26.12.23",
+          "to": "26.12.30",
+          "target": "2026-12-23",
           "baseline_lag_days": 0,
           "from_price": 13.35,
           "to_price": 13.35
@@ -260,31 +260,31 @@
       },
       "published_change_basis": {
         "직전관측": {
-          "from": "26.12.28",
-          "to": "26.12.29",
+          "from": "26.12.29",
+          "to": "26.12.30",
           "from_price": 13.35,
           "to_price": 13.35
         },
         "1주": {
-          "from": "26.12.22",
-          "to": "26.12.29",
-          "target": "2026-12-22",
+          "from": "26.12.23",
+          "to": "26.12.30",
+          "target": "2026-12-23",
           "baseline_lag_days": 0,
           "from_price": 13.35,
           "to_price": 13.35
         }
       },
       "last_trade": null,
-      "n_points": 7,
+      "n_points": 8,
       "range_1y": {
         "high": 13.35,
         "low": 13.32,
         "pos": 1.0,
         "basis": "published_quotes",
-        "end_label": "26.12.29",
+        "end_label": "26.12.30",
         "covers_full_year": false
       },
-      "flat_run": 5,
+      "flat_run": 6,
       "excluded": [],
       "weighted_audit": null,
       "alerts": []
@@ -3650,13 +3650,13 @@
       "value": null,
       "latest_quote_ratio": 0.9850187265917604,
       "comparable": false,
-      "basis": "CORSIA 26.12 / CORSIA_ABX 26.12.29",
+      "basis": "CORSIA 26.12 / CORSIA_ABX 26.12.30",
       "last_common_trade": {
-        "label": "26.12.29",
+        "label": "26.12.30",
         "value": 0.9775280898876405
       },
       "note": "참고값: 관측일·거래 여부·상품·환율 기준 차이; 현재 스프레드 해석 금지"
     }
   ],
-  "source_sha256": "9fa1ce4bd4e93815be11e4a59211db1d49402d911b30f9ba5b507cc7ab3de70a"
+  "source_sha256": "23064400a71cfbbb49bdf2e2266f8a0dff93443363d4766cd007750cb65e621b"
 }
